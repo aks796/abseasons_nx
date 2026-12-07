@@ -14,7 +14,7 @@
 #define PORT_BANNER   "abseasons_nx: Angry Birds Seasons (Rovio Fusion engine, armeabi-v7a)"
 
 /* The APK, by what is in it (any name): it holds Seasons' library. Of
- * several, the "AB Seasons WP" fan edition (com.rovio.angrybirdsseasons.wp,
+ * several, the "Angry Birds Seasons WebPit" fan edition (com.rovio.angrybirdsseasons.wp,
  * built on Rovio's Seasons 6.6.2) first; Rovio's own Seasons 6.6.2
  * (com.rovio.angrybirdsseasons) has the same library and runs as well. It
  * becomes game.apk, as in the other ports (the one there before

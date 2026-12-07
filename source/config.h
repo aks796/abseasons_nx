@@ -2,7 +2,7 @@
  * (folder, package, screen size, the library's region) are in port_config.h
  * (runtime/source/rt_settings.h).
  *
- * Angry Birds Seasons "AB Seasons WP" (com.rovio.angrybirdsseasons.wp,
+ * Angry Birds Seasons WebPit (com.rovio.angrybirdsseasons.wp,
  * versionName 6.7.0, versionCode 6620): a fan edition of Rovio's Angry Birds
  * Seasons 6.6.2, armeabi-v7a. Rovio's own "Fusion" C++ engine (Lua 5.1 +
  * Box2D, GLES2), one native library, Rovio's 6.6.2 build unchanged; the

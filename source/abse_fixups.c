@@ -1,7 +1,7 @@
 /* abse_fixups.c -- files of the game's own changed as it reads them (the
  * AAssetManager, abse_assets.c), where the edition's data has a fault.
  *
- * data/images/common/INGAME_BIRDS.compo.json: in the "AB Seasons WP"
+ * data/images/common/INGAME_BIRDS.compo.json: in the "Angry Birds Seasons WebPit"
  * edition it is a copy of INGAME_POWERUPS.compo.json -- every composite
  * sprite of the power-ups, besides the two the birds' group needs. The
  * birds' group is loaded at start-up, long before the power-ups' sheets,
