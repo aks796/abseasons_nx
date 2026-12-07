@@ -212,9 +212,7 @@ the collection as it was.
 ## Status
 
 Runs on hardware: menus, levels, controller and touchscreen input, audio,
-the free shop and the edition's online play. Levels run at close to 60 fps.
-The menus run slower, at about 35 fps: the game's own menu scripts take most
-of each frame.
+the free shop and the edition's online play.
 
 Rovio's store and ads are gone. `free_shop = false` in `config.ini` turns the
 free shop off.
@@ -231,7 +229,7 @@ the hand cursor work.
 
 **Angry Birds Seasons**: Rovio Entertainment
 
-**Angry Birds Seasons WebPit** and its online server: the edition's authors
+**Angry Birds Seasons WebPit** and its online server: the WebPit team
 
 The 32-bit toolchain and libnx32 come from
 [vita2hos](https://github.com/xerpi/vita2hos) by xerpi. The `.so` loader
