@@ -1,0 +1,32 @@
+# build outputs
+/build/
+/SD_CARD/
+/SD_CARD.zip
+*.elf
+*.nsp
+*.nro
+*.nacp
+*.npdm
+*.nso
+*.map
+*.lst
+/abseasons_nx.build
+/abseasons_nx.json
+/launcher/build/
+/launcher/romfs/
+# Mesa (mesa32's release: lib/ and include/), put here by hand
+/portlibs32/
+# logs from a console (they carry the console's install id): not shared
+/debug/
+# no game files, ever: the player supplies their own APK
+*.apk
+/mods/
+.DS_Store
+# the GitHub copy
+/github_repo/
+
+# the android32 runtime: a symlink while developing (a submodule in the GitHub export)
+/runtime
+# pictures tried for the launcher icon
+/icon.jpeg
+/image.jpg

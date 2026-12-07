@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 aks796
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+The android32 runtime (runtime/, a separate repository) is MIT as well;
+its so_util.c (Andy Nguyen, fgsfds, MIT) and nx32_virtmem.c (libnx authors,
+ISC) keep their own notices.
+
+source/LzmaDec.c, LzmaDec.h, 7zTypes.h, Compiler.h and Precomp.h are from
+the LZMA SDK by Igor Pavlov, in the public domain.
+
+Not covered by the MIT license above:
+
+- launcher/icon.jpg: the launcher icon, cut from the "AB Seasons WP"
+  edition's own app icon (res/mipmap-xxxhdpi/icon.png in its APK). Angry Birds
+  artwork (c) Rovio Entertainment; the edition's icon art its authors'.
+- source/cursor/*.png: the hand cursor, from Angry Birds Space's port
+  (abspace_nx). Angry Birds artwork (c) Rovio Entertainment: the PC edition's
+  cursor sheet, as distributed with ShadowBird81's Angry Birds Orbital
+  Escapade mod.
